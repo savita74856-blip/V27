@@ -1,0 +1,17 @@
+{
+  "showDialog": false,
+  "appVersionCode": 1,
+  "messageText": "Oops! ⏰ Oops! ⏰ THE VIP PANEL V27 HAS BEEN EXPIRED...........
+click the download button AND download new version ....",
+  "updateButtonText": "Update",
+  "updateButtonLink": "https://chat.whatsapp.com/GnfdeaiMde4CPaKsR89BtN?mode=ems_copy_t",
+  "updateButtonGradientStartColor": "#1E88E5",
+  "updateButtonGradientEndColor": "#64B5F6",
+  "cancelButtonText": "Cancel",
+  "cancelClosesApp": false,
+  "cancelButtonGradientStartColor": "#1E88E5",
+  "cancelButtonGradientEndColor": "#64B5F6",
+  "textGradientStartColor": "#1E88E5",
+  "textGradientEndColor": "#64B5F6",
+  "dialogBackgroundColor": "#FFFFFF"
+}
