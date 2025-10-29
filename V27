@@ -1,5 +1,5 @@
 {
-  "showDialog": false,
+  "showDialog": true,
   "appVersionCode": 1,
   "messageText": "Oops! ⏰ Oops! ⏰ THE VIP PANEL V27 HAS BEEN EXPIRED...........
 click the download button AND download new version ....",
@@ -8,7 +8,7 @@ click the download button AND download new version ....",
   "updateButtonGradientStartColor": "#1E88E5",
   "updateButtonGradientEndColor": "#64B5F6",
   "cancelButtonText": "Cancel",
-  "cancelClosesApp": false,
+  "cancelClosesApp": true,
   "cancelButtonGradientStartColor": "#1E88E5",
   "cancelButtonGradientEndColor": "#64B5F6",
   "textGradientStartColor": "#1E88E5",
